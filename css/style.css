@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background: #ecdfd0;
+}
+
+section{
+    width: 90%;
+    max-width: 1600px;
+    height: 716px;
+    border: 1px solid #896279;
+    margin: 90px auto;
+
+}
+#foto {
+    width: 35%;
+}
+
+#foto img{
+    width: 500px;
+}
+
+#fila{
+    width: 100%;
+    display: flex;
+}
+
+#info{
+    width: 65%;
+    padding-left: 0px;
+}
+
+#info h2{
+   
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Lora", serif;
+    margin-bottom: 0;
+}
+
+#info h1{
+
+    font-size: 45px;
+    font-weight: 700;
+    font-family: "Lora", serif;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#info #detalle{
+    width: 150px;
+    height: 4px;
+    background: #540a35;
+    margin-bottom: 40px;
+}
+
+#info p{
+    font-size: 23px;
+    width: 91%;
+}
+
+#info article{
+    border: 2px solid #c5238297;
+    width: 91%;
+}
+
+article ul li{
+    font-size: 23px;
+    list-style: none;
+    width: 48%;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#info #redes{
+    margin-top: 40px;
+}
+
+#info #redes a{
+    margin: 0 10px;
+}
+
+
+
